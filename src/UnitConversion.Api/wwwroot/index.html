@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Convert Pro - Premium Unit Converter</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow">
+        <div class="glow-1"></div>
+        <div class="glow-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">⇄</span>
+                <h1>Unit Convert <span class="gradient-text">Pro</span></h1>
+            </div>
+            <p class="subtitle">A premium, real-time conversion tool powered by ASP.NET Core Web API</p>
+        </header>
+
+        <main class="grid">
+            <!-- Main Conversion Card -->
+            <section class="card glassmorphism main-card">
+                <div class="card-header">
+                    <h2>Convert Values</h2>
+                    <span class="badge" id="category-badge">Select Category</span>
+                </div>
+
+                <div class="conversion-form">
+                    <!-- Category Selector -->
+                    <div class="form-group full-width">
+                        <label for="category-select">Category</label>
+                        <select id="category-select">
+                            <option value="" disabled selected>Loading categories...</option>
+                        </select>
+                    </div>
+
+                    <!-- Input Value -->
+                    <div class="form-group">
+                        <label for="value-input">Source Value</label>
+                        <input type="number" id="value-input" value="1" placeholder="Enter number..." step="any">
+                    </div>
+
+                    <!-- From Unit -->
+                    <div class="form-group">
+                        <label for="from-select">From Unit</label>
+                        <select id="from-select" disabled>
+                            <option value="" disabled selected>Select category first</option>
+                        </select>
+                    </div>
+
+                    <!-- Swap Button Row -->
+                    <div class="swap-row">
+                        <button type="button" id="swap-btn" title="Swap Units" disabled>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="currentColor">
+                                <path d="M280-120 80-320l200-200 57 56-104 104h367v80H233l104 104-57 56Zm400-320-57-56 104-104H360v-80h367L623-784l57-56 200 200-200 200Z"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- To Unit -->
+                    <div class="form-group">
+                        <label for="to-select">To Unit</label>
+                        <select id="to-select" disabled>
+                            <option value="" disabled selected>Select category first</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <button type="button" id="convert-btn" class="btn-primary" disabled>Convert Now</button>
+
+                <!-- Result Box -->
+                <div class="result-box" id="result-box">
+                    <div class="result-placeholder">Enter a value to see conversion result</div>
+                    <div class="result-content hidden">
+                        <span class="source-display"><span id="res-source-val">1</span> <span id="res-source-unit">m</span> =</span>
+                        <div class="result-value-wrapper">
+                            <span class="result-value" id="res-val">3.28084</span>
+                            <span class="result-unit" id="res-unit">ft</span>
+                        </div>
+                        <span class="result-formula" id="res-formula">Formula used: y = ax + b</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Supported Units Reference Card -->
+            <section class="card glassmorphism reference-card">
+                <div class="card-header">
+                    <h2>Supported Units</h2>
+                </div>
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="all">All</button>
+                    <button class="tab-btn" data-tab="length">Length</button>
+                    <button class="tab-btn" data-tab="temperature">Temperature</button>
+                    <button class="tab-btn" data-tab="weight">Weight</button>
+                </div>
+                <div class="table-container">
+                    <table class="units-table">
+                        <thead>
+                            <tr>
+                                <th>Code</th>
+                                <th>Name</th>
+                                <th>Category</th>
+                                <th>Scale</th>
+                                <th>Offset</th>
+                            </tr>
+                        </thead>
+                        <tbody id="units-table-body">
+                            <!-- Populated dynamically -->
+                            <tr>
+                                <td colspan="5" class="loading-td">Loading units registry...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="/swagger" target="_blank">View OpenAPI/Swagger Docs</a>
+                <span class="bullet">•</span>
+                <span class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    API Connected
+                </span>
+            </div>
+            <p>© 2026 Unit Convert Pro. Built using ASP.NET Core 8.0</p>
+        </footer>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>

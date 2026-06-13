@@ -1,0 +1,11 @@
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\bin\Debug\net8.0\UnitConversion.Core.deps.json
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\bin\Debug\net8.0\UnitConversion.Core.dll
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\bin\Debug\net8.0\UnitConversion.Core.pdb
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.AssemblyInfoInputs.cache
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.AssemblyInfo.cs
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.csproj.CoreCompileInputs.cache
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.dll
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\refint\UnitConversion.Core.dll
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\UnitConversion.Core.pdb
+C:\Users\vikas\OneDrive\Desktop\Task1\src\UnitConversion.Core\obj\Debug\net8.0\ref\UnitConversion.Core.dll

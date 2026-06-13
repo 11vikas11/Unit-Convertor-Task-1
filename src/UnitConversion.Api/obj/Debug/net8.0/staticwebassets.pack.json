@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\vikas\\OneDrive\\Desktop\\Task1\\src\\UnitConversion.Api\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\vikas\\OneDrive\\Desktop\\Task1\\src\\UnitConversion.Api\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\vikas\\OneDrive\\Desktop\\Task1\\src\\UnitConversion.Api\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.UnitConversion.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.UnitConversion.Api.props",
+      "PackagePath": "build\\UnitConversion.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.UnitConversion.Api.props",
+      "PackagePath": "buildMultiTargeting\\UnitConversion.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.UnitConversion.Api.props",
+      "PackagePath": "buildTransitive\\UnitConversion.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

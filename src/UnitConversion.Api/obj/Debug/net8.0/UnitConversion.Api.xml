@@ -1,0 +1,118 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>UnitConversion.Api</name>
+    </assembly>
+    <members>
+        <member name="T:UnitConversion.Api.Controllers.ConversionsController">
+            <summary>
+            API endpoints for performing unit conversions.
+            </summary>
+        </member>
+        <member name="M:UnitConversion.Api.Controllers.ConversionsController.ConvertGet(System.Double,System.String,System.String)">
+            <summary>
+            Converts a value from one unit to another via query parameters.
+            </summary>
+            <param name="value">The numeric value to convert.</param>
+            <param name="from">The code of the source unit (e.g. 'm').</param>
+            <param name="to">The code of the target unit (e.g. 'ft').</param>
+            <returns>A conversion response with the result and metadata.</returns>
+            <response code="200">Returns the converted value.</response>
+            <response code="400">If parameters are invalid or categories do not match.</response>
+            <response code="404">If a specified unit is not found.</response>
+        </member>
+        <member name="M:UnitConversion.Api.Controllers.ConversionsController.ConvertPost(UnitConversion.Api.Models.ConversionRequest)">
+            <summary>
+            Converts a value from one unit to another via a JSON payload.
+            </summary>
+            <param name="request">The conversion request containing details.</param>
+            <returns>A conversion response with the result and metadata.</returns>
+            <response code="200">Returns the converted value.</response>
+            <response code="400">If payload is invalid or categories do not match.</response>
+            <response code="404">If a specified unit is not found.</response>
+        </member>
+        <member name="T:UnitConversion.Api.Controllers.UnitsController">
+            <summary>
+            API endpoints for querying metadata of supported units and categories.
+            </summary>
+        </member>
+        <member name="M:UnitConversion.Api.Controllers.UnitsController.GetUnits">
+            <summary>
+            Gets all registered units.
+            </summary>
+            <returns>A list of all units.</returns>
+            <response code="200">Returns the list of units.</response>
+        </member>
+        <member name="M:UnitConversion.Api.Controllers.UnitsController.GetCategories">
+            <summary>
+            Gets all unique unit categories (e.g. Length, Temperature, Weight).
+            </summary>
+            <returns>A list of category names.</returns>
+            <response code="200">Returns the list of categories.</response>
+        </member>
+        <member name="M:UnitConversion.Api.Controllers.UnitsController.GetUnitsByCategory(System.String)">
+            <summary>
+            Gets all units belonging to a specific category.
+            </summary>
+            <param name="category">The category name (e.g. 'Length').</param>
+            <returns>A list of units in that category.</returns>
+            <response code="200">Returns the units for the specified category.</response>
+            <response code="400">If the category is empty or not supported.</response>
+        </member>
+        <member name="T:UnitConversion.Api.Middleware.ExceptionHandlingMiddleware">
+            <summary>
+            Middleware to handle exceptions globally and return standard ProblemDetails JSON responses.
+            </summary>
+        </member>
+        <member name="T:UnitConversion.Api.Models.ConversionRequest">
+            <summary>
+            Payload for requesting a unit conversion.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionRequest.Value">
+            <summary>
+            The numeric value to convert.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionRequest.From">
+            <summary>
+            The unit code of the source unit (e.g., 'm', 'C', 'kg').
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionRequest.To">
+            <summary>
+            The unit code of the target unit (e.g., 'ft', 'F', 'lb').
+            </summary>
+        </member>
+        <member name="T:UnitConversion.Api.Models.ConversionResponse">
+            <summary>
+            Response payload containing the result of a unit conversion.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionResponse.SourceValue">
+            <summary>
+            The original numeric value that was converted.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionResponse.From">
+            <summary>
+            The unit code converted from.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionResponse.To">
+            <summary>
+            The unit code converted to.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionResponse.Result">
+            <summary>
+            The resulting converted numeric value.
+            </summary>
+        </member>
+        <member name="P:UnitConversion.Api.Models.ConversionResponse.Category">
+            <summary>
+            The category of the conversion (e.g. Length, Temperature, Weight).
+            </summary>
+        </member>
+    </members>
+</doc>
